@@ -1,0 +1,523 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="VEYA is a calm, intelligent search and discovery platform for exploring knowledge.">
+  <title>veya</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="nav-shell">
+
+    <a class="brand" href="#" aria-label="VEYA home">
+      <img class="brand-logo" src="assets/veya-logo.svg" alt="VEYA">
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#search">Search</a>
+      <a href="#ecosystem">Products</a>
+      <a href="#discover">Discover</a>
+      <a href="#knowledge">Knowledge</a>
+      <a href="#research">Research</a>
+    </nav>
+
+    <div class="nav-actions">
+
+      <a class="text-button" href="account.html">Sign in</a>
+
+      <a class="account-button" href="account.html">
+        Create account
+      </a>
+
+      <button class="apps-button" type="button"
+        aria-label="Open VEYA apps" aria-expanded="false">
+      </button>
+
+      <div class="apps-menu" role="menu" aria-label="VEYA apps">
+        <a href="search.html" role="menuitem">
+          <span class="app-icon app-search">S</span>
+          <span>Search</span>
+        </a>
+
+        <a href="knowledge.html" role="menuitem">
+          <span class="app-icon app-knowledge">K</span>
+          <span>Knowledge</span>
+        </a>
+
+        <a href="research.html" role="menuitem">
+          <span class="app-icon app-research">R</span>
+          <span>Research</span>
+        </a>
+
+        <a href="#ecosystem" role="menuitem">
+          <span class="app-icon app-products">V</span>
+          <span>All products</span>
+        </a>
+      </div>
+
+      <button class="menu-button" type="button"
+        aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+    </div>
+  </div>
+
+  <nav class="mobile-nav" aria-label="Mobile navigation">
+    <a href="#search">Search</a>
+    <a href="#ecosystem">Products</a>
+    <a href="#discover">Discover</a>
+    <a href="#knowledge">Knowledge</a>
+    <a href="#research">Research</a>
+    <a href="account.html">Sign in</a>
+    <a href="account.html">Create account</a>
+  </nav>
+</header>
+
+
+<main>
+  <section class="hero" id="search">
+
+    <div class="hero-orbit orbit-one"></div>
+    <div class="hero-orbit orbit-two"></div>
+
+    <div class="hero-content">
+
+      <p class="eyebrow">A better way to explore</p>
+
+      <p class="hero-copy">
+        Explore knowledge, find answers and follow your curiosity.
+        <br>Everything starts with a question.
+      </p>
+
+      <form class="search-form" id="searchForm" role="search">
+
+        <div class="search-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="6.5"></circle>
+            <path d="m16 16 4 4"></path>
+          </svg>
+        </div>
+
+        <label class="sr-only" for="searchInput">veya</label>
+
+        <input
+          id="searchInput"
+          type="search"
+          autocomplete="off"
+          placeholder="Ask anything. Search the world..."
+          aria-label="Ask anything"
+        >
+
+        <button class="search-button" type="submit" aria-label="Search">
+          <span>Search</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6"></path>
+          </svg>
+        </button>
+
+      </form>
+
+      <div class="suggestions" aria-label="Suggested searches">
+        <button type="button" data-query="How does the human brain work?">How does the human brain work?</button>
+        <button type="button" data-query="Who invented the internet?">Who invented the internet?</button>
+        <button type="button" data-query="How do black holes form?">How do black holes form?</button>
+        <button type="button" data-query="What is quantum computing?">What is quantum computing?</button>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- SEARCH RESULTS -->
+
+  <section class="search-results" id="searchResults" aria-live="polite" hidden>
+
+    <div class="results-shell">
+
+      <div class="results-heading">
+
+        <div>
+          <p class="section-kicker">Results for</p>
+          <h2 id="resultsQuery"></h2>
+        </div>
+
+        <button class="close-results" type="button" aria-label="Close search results">
+          <svg viewBox="0 0 24 24">
+            <path d="m6 6 12 12M18 6 6 18"></path>
+          </svg>
+        </button>
+
+      </div>
+
+      <div class="answer-grid">
+
+        <article class="answer-card">
+
+          <div class="answer-label">
+            <span></span>veya
+          </div>
+
+          <img id="knowledge-image" hidden alt=""
+            style="width:100%;max-height:260px;object-fit:cover;border-radius:10px;margin:10px 0;">
+
+          <h3 id="answerTitle">A clear answer, grounded in sources</h3>
+
+          <p id="answerText">
+            Search VEYA to begin exploring a subject. You will see a concise explanation, reliable sources and connections to related ideas.
+          </p>
+
+          <div class="answer-source">
+            <span class="source-number">1</span>
+            <div>
+              <strong>Knowledge begins with context</strong>
+              <p>VEYA connects questions with reliable, verifiable information.</p>
+            </div>
+          </div>
+
+          <div class="follow-ups">
+            <span>Explore further</span>
+            <button type="button" data-query="Why is this topic important?">Why is this topic important?</button>
+            <button type="button" data-query="What are the key concepts?">What are the key concepts?</button>
+          </div>
+
+        </article>
+
+        <aside class="sources-card">
+          <p class="sources-title">Sources</p>
+
+          <a href="https://en.wikipedia.org/" target="_blank" rel="noopener noreferrer">
+            <span>1</span>
+            <div>
+              <strong>Wikipedia</strong>
+              <small>en.wikipedia.org</small>
+            </div>
+          </a>
+
+          <a href="https://www.britannica.com/" target="_blank" rel="noopener noreferrer">
+            <span>2</span>
+            <div>
+              <strong>Britannica</strong>
+              <small>britannica.com</small>
+            </div>
+          </a>
+
+          <a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer">
+            <span>3</span>
+            <div>
+              <strong>Google Scholar</strong>
+              <small>scholar.google.com</small>
+            </div>
+          </a>
+
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- DISCOVERY -->
+
+  <section class="discovery" id="discover">
+
+    <div class="section-shell">
+
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Daily discovery</p>
+          <h2>Something worth discovering</h2>
+        </div>
+
+        <a class="arrow-link" href="explore.html">
+          Explore all <span>→</span>
+        </a>
+      </div>
+
+      <article class="discovery-card">
+
+        <div class="discovery-image">
+          <img src="assets/cosmos.svg" alt="The dark expanse of space with a distant galaxy">
+          <span class="image-index">01</span>
+        </div>
+
+        <div class="discovery-content">
+
+          <p class="topic-label">Science <span>·</span> Space</p>
+
+          <h3>The quiet architecture of the universe</h3>
+
+          <p>
+            Long before stars became visible, vast networks of dark matter began shaping the cosmic web—the invisible structure that holds galaxies together.
+          </p>
+
+          <div class="discovery-meta">
+            <span>Source: NASA</span>
+            <a href="https://science.nasa.gov/universe/" target="_blank" rel="noopener noreferrer">
+              Explore further <span>↗</span>
+            </a>
+          </div>
+
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+
+  <!-- ECOSYSTEM -->
+
+  <section class="ecosystem" id="ecosystem">
+
+    <div class="section-shell">
+
+      <div class="ecosystem-heading">
+        <div>
+          <p class="section-kicker">The VEYA ecosystem</p>
+          <h2>One account. Many ways forward.</h2>
+        </div>
+
+        <p>
+          VEYA will grow as a connected set of original services. The products below are clearly marked as available or planned.
+        </p>
+      </div>
+
+      <div class="ecosystem-index" aria-label="VEYA products">
+
+        <a class="ecosystem-item ecosystem-live" href="search.html">
+          <span class="ecosystem-number">01</span>
+          <div>
+            <h3>Search</h3>
+            <p>Find information across answers, web results and sources.</p>
+          </div>
+          <span class="ecosystem-status">Available</span>
+          <b>↗</b>
+        </a>
+
+        <a class="ecosystem-item ecosystem-live" href="knowledge.html">
+          <span class="ecosystem-number">02</span>
+          <div>
+            <h3>Knowledge</h3>
+            <p>Understand subjects through structured explanations.</p>
+          </div>
+          <span class="ecosystem-status">Available</span>
+          <b>↗</b>
+        </a>
+
+        <a class="ecosystem-item ecosystem-live" href="research.html">
+          <span class="ecosystem-number">03</span>
+          <div>
+            <h3>Research</h3>
+            <p>Build source collections and explore a question deeply.</p>
+          </div>
+          <span class="ecosystem-status">Available</span>
+          <b>↗</b>
+        </a>
+
+        <div class="ecosystem-item">
+          <span class="ecosystem-number">04</span>
+          <div>
+            <h3>Mail</h3>
+            <p>Private communication connected to a VEYA account.</p>
+          </div>
+          <span class="ecosystem-status">Planned</span>
+        </div>
+
+        <div class="ecosystem-item">
+          <span class="ecosystem-number">05</span>
+          <div>
+            <h3>Drive</h3>
+            <p>Secure personal storage and collaborative files.</p>
+          </div>
+          <span class="ecosystem-status">Planned</span>
+        </div>
+
+        <div class="ecosystem-item">
+          <span class="ecosystem-number">06</span>
+          <div>
+            <h3>Maps</h3>
+            <p>Maps and routes built from licensed geographic data.</p>
+          </div>
+          <span class="ecosystem-status">Planned</span>
+        </div>
+
+        <div class="ecosystem-item ecosystem-wide">
+          <span class="ecosystem-number">07</span>
+          <div>
+            <h3>Later services</h3>
+            <p>Documents, Translate, Calendar, Video and Cloud will be developed only after the identity, storage and search foundations are complete.</p>
+          </div>
+          <span class="ecosystem-status">Roadmap</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section class="explore" id="explore">
+
+    <div class="section-shell">
+
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">Explore knowledge</p>
+          <h2>Follow your curiosity</h2>
+        </div>
+
+        <div class="category-controls" aria-label="Category carousel controls">
+          <button class="category-prev" type="button" aria-label="Previous categories">←</button>
+          <button class="category-next" type="button" aria-label="Next categories">→</button>
+        </div>
+      </div>
+
+      <div class="category-grid">
+
+        <a class="category-card" href="search.html?q=Science%20and%20space" data-query="Science and space">
+          <div class="category-image">
+            <img src="assets/space.svg" alt="Stars across the night sky">
+          </div>
+          <div class="category-content">
+            <span>01</span>
+            <div>
+              <h3>Science and space</h3>
+              <p>Discover how the universe works.</p>
+            </div>
+            <b>↗</b>
+          </div>
+        </a>
+
+        <a class="category-card" href="search.html?q=History" data-query="History">
+          <div class="category-image">
+            <img src="assets/history.svg" alt="Ancient stone architecture">
+          </div>
+          <div class="category-content">
+            <span>02</span>
+            <div>
+              <h3>History</h3>
+              <p>Explore humanity's past.</p>
+            </div>
+            <b>↗</b>
+          </div>
+        </a>
+
+        <a class="category-card" href="search.html?q=Technology" data-query="Technology">
+          <div class="category-image">
+            <img src="assets/technology.svg" alt="Detailed circuit board">
+          </div>
+          <div class="category-content">
+            <span>03</span>
+            <div>
+              <h3>Technology</h3>
+              <p>Understand tomorrow's ideas today.</p>
+            </div>
+            <b>↗</b>
+          </div>
+        </a>
+
+        <a class="category-card" href="search.html?q=Nature" data-query="Nature">
+          <div class="category-image">
+            <img src="assets/nature.svg" alt="Sunlight in a green forest">
+          </div>
+          <div class="category-content">
+            <span>04</span>
+            <div>
+              <h3>Nature</h3>
+              <p>Explore life and the natural world.</p>
+            </div>
+            <b>↗</b>
+          </div>
+        </a>
+
+      </div>
+
+      <div class="topic-list" id="knowledge" aria-label="More topics">
+        <button type="button" data-query="Business and economics">Business &amp; economics</button>
+        <button type="button" data-query="Mathematics">Mathematics</button>
+        <button type="button" data-query="Arts and culture">Arts &amp; culture</button>
+        <button type="button" data-query="Philosophy">Philosophy</button>
+        <button type="button" data-query="Health and human biology">Health &amp; biology</button>
+        <button type="button" data-query="Geography">Geography</button>
+      </div>
+
+    </div>
+  </section>
+  <section class="research-band" id="research">
+
+    <div class="section-shell research-shell">
+
+      <p class="section-kicker">Go deeper</p>
+
+      <h2>
+        Not just an answer.<br>
+        <em>A way to understand.</em>
+      </h2>
+
+      <p>
+        VEYA connects evidence, explanations and ideas—so every question can become a journey.
+      </p>
+
+      <button class="research-button" type="button"
+        data-query="How can I research this topic deeply?">
+        Start researching <span>→</span>
+      </button>
+
+    </div>
+  </section>
+
+</main>
+<footer>
+
+  <div class="footer-shell">
+
+    <div class="footer-brand">
+      <a class="brand brand-footer" href="#" aria-label="VEYA home">
+        <img class="brand-logo" src="assets/veya-logo.svg" alt="VEYA">
+      </a>
+
+      <p>One question can open<br>an entire universe.</p>
+    </div>
+
+    <div class="footer-links">
+
+      <div>
+        <h3>Company</h3>
+        <a href="#">About VEYA</a>
+        <a href="#">Contact</a>
+        <a href="#">Help centre</a>
+        <a href="#">Advertise</a>
+      </div>
+
+      <div>
+        <h3>Legal</h3>
+        <a href="#">Privacy policy</a>
+        <a href="#">Terms of service</a>
+        <a href="#">Cookies</a>
+        <a href="#">Source policy</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 VEYA</span>
+    <span>SEARCH · UNDERSTAND · DISCOVER</span>
+  </div>
+
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

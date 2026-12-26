@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>veya</title><link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+</head>
+<body class="inner-page">
+  <header class="inner-header"><div class="inner-nav">
+    <a class="brand" href="index.html" aria-label="VEYA home"><img class="brand-logo" src="assets/veya-logo.svg" alt="VEYA"></a>
+    <nav class="inner-links"><a href="search.html">Search</a><a href="explore.html">Explore</a><a class="active" href="knowledge.html">Knowledge</a><a href="research.html">Research</a></nav>
+    <div class="inner-actions"><button data-modal="signin">Sign in</button><button class="solid" data-modal="signup">Create account</button><button class="apps-button" type="button" aria-label="Open VEYA apps" aria-expanded="false"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></button><div class="apps-menu" role="menu" aria-label="VEYA apps"><a href="search.html" role="menuitem"><span class="app-icon app-search">S</span><span>Search</span></a><a href="knowledge.html" role="menuitem"><span class="app-icon app-knowledge">K</span><span>Knowledge</span></a><a href="research.html" role="menuitem"><span class="app-icon app-research">R</span><span>Research</span></a><a href="index.html#ecosystem" role="menuitem"><span class="app-icon app-products">V</span><span>All products</span></a></div></div>
+    <button class="menu-button inner-menu-button" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div><nav class="inner-mobile-nav" aria-label="Mobile navigation"><a href="search.html">Search</a><a href="explore.html">Explore</a><a href="knowledge.html">Knowledge</a><a href="research.html">Research</a></nav></header>
+  <main>
+    <section class="page-hero knowledge-hero"><p class="section-kicker">Knowledge</p><h1>From the basics to the big picture</h1><p>Clear explanations, visual connections and source-grounded context.</p></section>
+    <section class="knowledge-layout">
+      <aside class="knowledge-nav"><h2>Explore a topic</h2><a class="active" href="#">Artificial intelligence</a><a href="#">Cosmology</a><a href="#">Human biology</a><a href="#">Ancient history</a><a href="#">Climate science</a></aside>
+      <article class="knowledge-article">
+        <p class="topic-label">Technology · Artificial intelligence</p><h2>What is artificial intelligence?</h2>
+        <p class="lead">Artificial intelligence is the field of creating computer systems that can perform tasks associated with human intelligence, such as recognising patterns, making decisions and generating language.</p>
+        <div class="concept-grid"><div><span>01</span><h3>Learning</h3><p>Systems improve their performance by recognising patterns in data.</p></div><div><span>02</span><h3>Reasoning</h3><p>Models use rules or learned relationships to reach conclusions.</p></div><div><span>03</span><h3>Perception</h3><p>Computers interpret images, speech and other signals.</p></div></div>
+        <div class="knowledge-sources"><strong>Sources</strong><span>Stanford AI Index</span><span>NASA</span><span>MIT</span></div>
+      </article>
+    </section>
+  </main>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

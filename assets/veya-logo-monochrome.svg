@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 206 64" role="img" aria-labelledby="title">
+  <title id="title">VEYA monochrome logo</title>
+  <g fill="#202124">
+    <path d="M8 10h12l12 29 12-29h12L37 56H27L8 10Z"/>
+  </g>
+  <circle cx="32" cy="51" r="4" fill="#FFFFFF"/>
+  <text x="66" y="46" fill="#202124" font-family="DM Sans,Segoe UI,Arial,sans-serif" font-size="46" font-weight="600" letter-spacing="-2.6">veya</text>
+</svg>

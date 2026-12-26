@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>veya</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="inner-page">
+  <header class="inner-header">
+    <div class="inner-nav">
+      <a class="brand" href="index.html" aria-label="VEYA home"><img class="brand-logo" src="assets/veya-logo.svg" alt="VEYA"></a>
+      <nav class="inner-links" aria-label="Main navigation">
+        <a class="active" href="search.html">Search</a><a href="explore.html">Explore</a><a href="knowledge.html">Knowledge</a><a href="research.html">Research</a>
+      </nav>
+      <div class="inner-actions">
+        <button data-modal="signin">Sign in</button><button class="solid" data-modal="signup">Create account</button>
+        <button class="apps-button" type="button" aria-label="Open VEYA apps" aria-expanded="false"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></button>
+        <div class="apps-menu" role="menu" aria-label="VEYA apps"><a href="search.html" role="menuitem"><span class="app-icon app-search">S</span><span>Search</span></a><a href="knowledge.html" role="menuitem"><span class="app-icon app-knowledge">K</span><span>Knowledge</span></a><a href="research.html" role="menuitem"><span class="app-icon app-research">R</span><span>Research</span></a><a href="index.html#ecosystem" role="menuitem"><span class="app-icon app-products">V</span><span>All products</span></a></div>
+      </div>
+      <button class="menu-button inner-menu-button" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+    <nav class="inner-mobile-nav" aria-label="Mobile navigation"><a href="search.html">Search</a><a href="explore.html">Explore</a><a href="knowledge.html">Knowledge</a><a href="research.html">Research</a></nav>
+  </header>
+  <main>
+    <section class="search-page">
+      <form class="inner-search" id="innerSearchForm">
+        <label class="sr-only" for="innerSearchInput">Search VEYA</label>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+        <input id="innerSearchInput" type="search" placeholder="Ask anything. Search the world..." autofocus>
+        <button type="submit">Search <span>→</span></button>
+      </form>
+      <div class="inner-tabs"><button class="active" type="button">Answers</button><button type="button">Knowledge</button><button type="button">Chat</button><button type="button">Web</button><button type="button">Images</button><button type="button">Videos</button></div>
+    </section>
+    <section class="results-page">
+      <div class="results-page-shell">
+        <div class="query-heading">
+          <p>Results for</p>
+          <h1 id="queryTitle">How do black holes form?</h1>
+        </div>
+        <div class="tab-panel answer-grid" data-tab="Answers">
+          <article class="answer-card">
+            <div class="answer-label"><span></span> VEYA answer</div>
+            <h2 id="answerTitle">A black hole is a region of extreme gravity</h2>
+            <p id="answerText">Black holes form when a large amount of matter becomes concentrated into a very small region. Their gravity becomes so intense that not even light can escape from beyond the event horizon.</p>
+            <div class="key-facts"><h3>Key ideas</h3><ul><li>Gravity defines the region beyond the event horizon.</li><li>Stellar-mass black holes form from massive collapsing stars.</li><li>Supermassive black holes exist at the centre of most galaxies.</li></ul></div>
+            <div class="follow-ups"><span>Explore further</span><button type="button" data-query="What is an event horizon?">What is an event horizon?</button><button type="button" data-query="How do scientists detect black holes?">How are they detected?</button></div>
+          </article>
+          <aside class="sources-card">
+            <p class="sources-title">Sources</p>
+            <a href="https://science.nasa.gov/universe/black-holes/" target="_blank"><span>1</span><div><strong>NASA</strong><small>science.nasa.gov</small></div></a>
+            <a href="https://www.nature.com/subjects/black-holes" target="_blank"><span>2</span><div><strong>Nature</strong><small>nature.com</small></div></a>
+            <a href="https://www.britannica.com/science/black-hole" target="_blank"><span>3</span><div><strong>Britannica</strong><small>britannica.com</small></div></a>
+          </aside>
+        </div>
+        <div class="tab-panel knowledge-panel" data-tab="Knowledge" hidden>
+          <aside class="knowledge-toc">
+            <strong>Contents</strong>
+            <a href="#knowledge-overview">Overview</a>
+            <a href="#knowledge-history">History</a>
+            <a href="#knowledge-products">Products</a>
+            <a href="#knowledge-references">References</a>
+          </aside>
+          <article class="knowledge-article">
+            <div class="knowledge-title-row">
+              <div>
+                <p class="knowledge-label">Knowledge</p>
+                <h2 id="knowledge-title">NVIDIA Corporation</h2>
+              </div>
+              <span class="knowledge-status">Reference article</span>
+            </div>
+            <div class="knowledge-columns">
+              <div class="knowledge-copy">
+                <section id="knowledge-overview">
+                  <p id="knowledge-lead"></p>
+                </section>
+                <section id="knowledge-history">
+                  <h3>History</h3>
+                  <p id="knowledge-history-copy"></p>
+                </section>
+                <section id="knowledge-products">
+                  <h3>Products and services</h3>
+                  <p id="knowledge-products-copy"></p>
+                </section>
+                <section id="knowledge-references">
+                  <h3>References</h3>
+                  <ol id="knowledge-references-list"></ol>
+                </section>
+              </div>
+              <aside class="knowledge-infobox" id="knowledge-infobox">
+                <h3 id="infobox-title">NVIDIA Corporation</h3>
+                <dl>
+                  <div><dt>Type</dt><dd id="infobox-type">Technology company</dd></div>
+                  <div><dt>Founded</dt><dd id="infobox-founded">1993</dd></div>
+                  <div><dt>Headquarters</dt><dd id="infobox-headquarters">Santa Clara, California</dd></div>
+                  <div><dt>Key person</dt><dd id="infobox-key">Jensen Huang</dd></div>
+                  <div><dt>Industry</dt><dd id="infobox-industry">Semiconductors and software</dd></div>
+                </dl>
+              </aside>
+            </div>
+          </article>
+        </div>
+        <div class="tab-panel result-list" data-tab="Web" hidden>
+          <a href="https://www.britannica.com/" target="_blank"><span>britannica.com</span><h2>Britannica — authoritative reference</h2><p>Clear background information, definitions and verified historical context.</p></a>
+          <a href="https://www.nature.com/" target="_blank"><span>nature.com</span><h2>Nature — research and scientific publications</h2><p>Peer-reviewed research, news and analysis across scientific disciplines.</p></a>
+          <a href="https://scholar.google.com/" target="_blank"><span>scholar.google.com</span><h2>Google Scholar — academic search</h2><p>Search scholarly literature across journals, conferences and repositories.</p></a>
+        </div>
+        <div class="tab-panel media-grid" data-tab="Images" hidden>
+          <a href="https://unsplash.com/s/photos/knowledge" target="_blank"><img src="assets/space.svg" alt="Science and space"><span>Science and space</span></a>
+          <a href="https://unsplash.com/s/photos/history" target="_blank"><img src="assets/history.svg" alt="History and archaeology"><span>History and archaeology</span></a>
+          <a href="https://unsplash.com/s/photos/nature" target="_blank"><img src="assets/nature.svg" alt="Nature and life"><span>Nature and life</span></a>
+        </div>
+        <div class="tab-panel assistant-panel" data-tab="Chat" hidden>
+          <div class="assistant-status"><span></span><div><strong>VEYA assistant</strong><small>Guidance only — verify important decisions with a qualified source</small></div></div>
+          <div class="assistant-messages" id="assistantMessages" aria-live="polite">
+            <div class="assistant-message assistant-message-veya">
+              <strong>VEYA</strong>
+              <p>Describe what you are trying to solve. I can organise next steps, compare options and point you toward reliable sources.</p>
+            </div>
+          </div>
+          <form class="assistant-form" id="assistantForm">
+            <label class="sr-only" for="assistantInput">Message VEYA</label>
+            <input id="assistantInput" type="text" placeholder="Ask a follow-up or explain the issue..." autocomplete="off">
+            <button type="submit" aria-label="Send message">→</button>
+          </form>
+        </div>
+        <div class="tab-panel result-list" data-tab="Videos" hidden>
+          <a href="https://www.youtube.com/results?search_query=educational+documentary" target="_blank"><span>YouTube</span><h2>Educational documentaries and lectures</h2><p>Explore expert explanations, visual demonstrations and in-depth courses.</p></a>
+          <a href="https://www.ted.com/topics" target="_blank"><span>TED</span><h2>Ideas and talks from leading voices</h2><p>Concise talks about science, culture, technology and the human experience.</p></a>
+        </div>
+      </div>
+    </section>
+  </main>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>veya</title><link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css">
+</head>
+<body class="inner-page research-page">
+  <header class="inner-header dark"><div class="inner-nav">
+    <a class="brand" href="index.html" aria-label="VEYA home"><img class="brand-logo" src="assets/veya-logo-dark.svg" alt="VEYA"></a>
+    <nav class="inner-links"><a href="search.html">Search</a><a href="explore.html">Explore</a><a href="knowledge.html">Knowledge</a><a class="active" href="research.html">Research</a></nav>
+    <div class="inner-actions"><button data-modal="signin">Sign in</button><button class="solid" data-modal="signup">Create account</button><button class="apps-button" type="button" aria-label="Open VEYA apps" aria-expanded="false"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></button><div class="apps-menu" role="menu" aria-label="VEYA apps"><a href="search.html" role="menuitem"><span class="app-icon app-search">S</span><span>Search</span></a><a href="knowledge.html" role="menuitem"><span class="app-icon app-knowledge">K</span><span>Knowledge</span></a><a href="research.html" role="menuitem"><span class="app-icon app-research">R</span><span>Research</span></a><a href="index.html#ecosystem" role="menuitem"><span class="app-icon app-products">V</span><span>All products</span></a></div></div>
+    <button class="menu-button inner-menu-button" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div><nav class="inner-mobile-nav" aria-label="Mobile navigation"><a href="search.html">Search</a><a href="explore.html">Explore</a><a href="knowledge.html">Knowledge</a><a href="research.html">Research</a></nav></header>
+  <main>
+    <section class="research-workspace">
+      <aside class="research-sidebar"><p>Research</p><button class="active">New research</button><button>Saved reports</button><button>Source library</button></aside>
+      <div class="research-main">
+        <p class="section-kicker">Deep research</p><h1>Turn a question into an understanding.</h1>
+        <form class="research-form"><input type="text" placeholder="What would you like to investigate?"><button type="button">Start research →</button></form>
+        <div class="research-steps"><article><span>1</span><h2>Gather</h2><p>Find relevant evidence across reliable sources.</p></article><article><span>2</span><h2>Analyse</h2><p>Compare claims, context and supporting details.</p></article><article><span>3</span><h2>Understand</h2><p>Receive a clear report with visible citations.</p></article></div>
+      </div>
+    </section>
+  </main>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>veya</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="inner-page">
+  <header class="inner-header">
+    <div class="inner-nav">
+      <a class="brand" href="index.html" aria-label="VEYA home">
+        <img class="brand-logo" src="assets/veya-logo.svg" alt="VEYA">
+      </a>
+      <nav class="inner-links" aria-label="Section navigation">
+        <a href="search.html">Search</a>
+        <a class="active" href="explore.html">Explore</a>
+        <a href="knowledge.html">Knowledge</a>
+        <a href="research.html">Research</a>
+      </nav>
+      <div class="inner-actions">
+        <button type="button" data-modal="signin">Sign in</button>
+        <button type="button" class="solid" data-modal="signup">Create account</button>
+        <button class="apps-button" type="button" aria-label="Open VEYA apps" aria-expanded="false">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </button>
+        <div class="apps-menu" role="menu" aria-label="VEYA apps">
+          <a href="search.html" role="menuitem"><span class="app-icon app-search">S</span><span>Search</span></a>
+          <a href="knowledge.html" role="menuitem"><span class="app-icon app-knowledge">K</span><span>Knowledge</span></a>
+          <a href="research.html" role="menuitem"><span class="app-icon app-research">R</span><span>Research</span></a>
+          <a href="index.html#ecosystem" role="menuitem"><span class="app-icon app-products">V</span><span>All products</span></a>
+        </div>
+      </div>
+      <button class="menu-button inner-menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+    <nav class="inner-mobile-nav" aria-label="Mobile navigation">
+      <a href="search.html">Search</a>
+      <a href="explore.html">Explore</a>
+      <a href="knowledge.html">Knowledge</a>
+      <a href="research.html">Research</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="section-kicker">Explore</p>
+      <h1>Choose a path for your curiosity</h1>
+      <p>Discover ideas, places and questions across live Wikipedia articles and related topics.</p>
+    </section>
+
+    <section class="explore-page-grid" id="discover" aria-label="Explore categories">
+      <a href="knowledge.html?q=Science%20and%20space" data-query="Science and space">
+        <article class="feature-tile">
+          <img src="assets/space.svg" alt="Stars in a night sky">
+          <div>
+            <span>Science and space</span>
+            <h2>How the universe works</h2>
+            <p>Live encyclopedia overview &amp; photos</p>
+          </div>
+        </article>
+      </a>
+      <a href="knowledge.html?q=History" data-query="History">
+        <article class="feature-tile">
+          <img src="assets/history.svg" alt="Ancient stone architecture">
+          <div>
+            <span>History</span>
+            <h2>Humanity's past</h2>
+            <p>Live encyclopedia overview &amp; photos</p>
+          </div>
+        </article>
+      </a>
+      <a href="knowledge.html?q=Technology" data-query="Technology">
+        <article class="feature-tile">
+          <img src="assets/technology.svg" alt="Circuit board">
+          <div>
+            <span>Technology</span>
+            <h2>Ideas shaping tomorrow</h2>
+            <p>Live encyclopedia overview &amp; photos</p>
+          </div>
+        </article>
+      </a>
+      <a href="knowledge.html?q=Nature" data-query="Nature">
+        <article class="feature-tile">
+          <img src="assets/nature.svg" alt="Green forest">
+          <div>
+            <span>Nature</span>
+            <h2>The living world</h2>
+            <p>Live encyclopedia overview &amp; photos</p>
+          </div>
+        </article>
+      </a>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" aria-hidden="true">
+    <div class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" aria-label="Close">×</button>
+      <div class="modal-brand"><img class="brand-logo" src="assets/veya-logo.svg" alt="VEYA"></div>
+      <h2 id="modalTitle">Welcome to VEYA</h2>
+      <p id="modalCopy">Sign in to save your discoveries.</p>
+      <form id="authForm">
+        <label for="email">Email address</label>
+        <input id="email" type="email" placeholder="you@example.com" required>
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="••••••••" minlength="6" required>
+        <button type="submit" id="authSubmit">Continue</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script src="script.js"></script>
+  
+</body>
+</html>
